@@ -9,13 +9,13 @@ My diploma thesis compared deep-learning and classical models for sentiment anal
 **Languages:** Python · SQL · C++ · HTML/CSS · JavaScript (basic)  
 **Backend:** FastAPI · SQLAlchemy · Alembic · Pydantic · REST API design  
 **Data & ML:** pandas · NumPy · scikit-learn · TensorFlow/Keras · Jupyter  
-**Tools:** Git · Linux · Render · GitHub Pages
+**Tools:** Git · GitHub Actions · pytest · Linux · Render · GitHub Pages
 
 ## Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [business-crm](https://github.com/romanp217/business-crm) | REST API for managing customers and invoices | FastAPI, SQLAlchemy, Alembic |
+| [business-crm](https://github.com/romanp217/business-crm) | REST API for customers and invoices with migrations, tests and CI | FastAPI, SQLAlchemy, Alembic, pytest |
 | [diploma-thesis](https://github.com/romanp217/diploma-thesis) | Sentiment analysis on 40k tweets: CNN vs LSTM vs RNN vs SVM | TensorFlow/Keras, scikit-learn |
 | [simple-rest-api](https://github.com/romanp217/simple-rest-api) | Users, products and orders API, deployed on Render | FastAPI, Pydantic |
 | [portfolio-website](https://github.com/romanp217/portfolio-website) | My personal site | HTML, CSS, GitHub Pages |
